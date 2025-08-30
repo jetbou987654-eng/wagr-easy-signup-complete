@@ -1,0 +1,1 @@
+This is a placeholder. The original project structure needs to be regenerated.
